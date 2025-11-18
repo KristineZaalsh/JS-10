@@ -25,10 +25,13 @@ function loadTodo() {
 //
          const btn = document.createElement("button");
         btn.textContent = "delete";
-        btn.style.marginLeft = "10px";
+        
         btn.onclick = () => deleteTodo(index)
+
+
+
               li.appendChild(btn);
         list.appendChild(li);
     });
-}
+};
 loadTodo();
